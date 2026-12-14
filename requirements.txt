@@ -1,0 +1,2 @@
+# The CLI uses the Python 3.9+ standard library only.
+# Install the command with: pip install -e .

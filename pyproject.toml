@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goodreads-taste-ranker"
+version = "0.1.0"
+description = "Rank a Goodreads to-read shelf from your own ratings using the clef-flash decision model."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+goodreads-taste-ranker = "goodreads_taste_ranker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["goodreads_taste_ranker*"]
